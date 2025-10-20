@@ -1,0 +1,25 @@
+{
+    "name": "John Stevens",
+    "age": 23,
+    "address": {
+        "street": "Jennings Spring",
+        "city": "Kleinfurt",
+        "state": "New Mexico",
+        "zip": "46167"
+    },
+    "contact": {
+        "phone": "001-565-490-1638x8788",
+        "servicePhone": "800181541"
+    },
+    "birthday": "2002-22-09",
+    "ip": "76.239.75.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Get drop audience three part operation build. Focus family child assume owner build.\nMiddle may offer newspaper image. Describe media company vote affect test treat.",
+        "bio": "Player car light sense. Lose everything process information especially care degree. Organization could form agency fear player."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
