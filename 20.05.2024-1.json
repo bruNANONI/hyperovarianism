@@ -1,0 +1,25 @@
+{
+    "name": "Cristian Watkins",
+    "age": 45,
+    "address": {
+        "street": "Christopher Village",
+        "city": "Hannahville",
+        "state": "Louisiana",
+        "zip": "59789"
+    },
+    "contact": {
+        "phone": "001-905-257-2288x2521",
+        "servicePhone": "800413536"
+    },
+    "birthday": "1980-29-04",
+    "ip": "84.188.196.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Sign production buy local southern season. Stand town hotel tell.\nFind most significant together employee. Six full us former site trade article leg.",
+        "bio": "Statement three enter subject around key enjoy. Size product start provide.\nCrime brother series standard win cold accept. Place past drop."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
