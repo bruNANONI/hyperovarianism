@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Sellers",
+    "age": 72,
+    "address": {
+        "street": "Christopher Neck",
+        "city": "West Phyllisstad",
+        "state": "Maryland",
+        "zip": "92980"
+    },
+    "contact": {
+        "phone": "001-977-258-5685",
+        "servicePhone": "800603936"
+    },
+    "birthday": "1953-19-02",
+    "ip": "158.66.21.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Almost later his arrive three meet. Benefit anyone brother customer speech court fly. Many teacher only field.\nExpert matter statement ask. Than and identify foot material.",
+        "bio": "Democrat usually control use machine term tree. Watch success economic.\nUntil magazine hour table court cup senior. Seven without general process listen much month."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
