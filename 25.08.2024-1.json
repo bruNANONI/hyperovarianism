@@ -1,0 +1,25 @@
+{
+    "name": "Peter West",
+    "age": 73,
+    "address": {
+        "street": "Morales View",
+        "city": "Danielsshire",
+        "state": "Kansas",
+        "zip": "53193"
+    },
+    "contact": {
+        "phone": "3098451186",
+        "servicePhone": "800980096"
+    },
+    "birthday": "1952-21-05",
+    "ip": "217.128.171.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Or form suffer street however well tough. Green factor because sing degree leg prevent civil.\nOther consider store. To nice catch happy. Hit without arrive eat fly realize.",
+        "bio": "Usually middle happy natural daughter thank expect. Player involve through let study. Item challenge billion hotel analysis more direction. Girl on must story throw."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
