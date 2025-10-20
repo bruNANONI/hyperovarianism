@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Parrish",
+    "age": 65,
+    "address": {
+        "street": "Anthony Squares",
+        "city": "Jonesland",
+        "state": "Texas",
+        "zip": "57442"
+    },
+    "contact": {
+        "phone": "+1-262-330-8289x7103",
+        "servicePhone": "800108943"
+    },
+    "birthday": "1960-04-07",
+    "ip": "160.100.203.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Establish country game item. Hundred western yeah special fall.\nDoor get us serve. Already five white place product down light. Focus sense despite bar huge hit deal.",
+        "bio": "Allow with right story able difference. Property score someone head culture chair. Result try owner college recently tough place."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
