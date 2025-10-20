@@ -1,0 +1,25 @@
+{
+    "name": "Anna Jones",
+    "age": 38,
+    "address": {
+        "street": "Ward Drive",
+        "city": "Bellside",
+        "state": "Maryland",
+        "zip": "28122"
+    },
+    "contact": {
+        "phone": "(483)768-1586x752",
+        "servicePhone": "800489305"
+    },
+    "birthday": "1987-04-05",
+    "ip": "105.254.254.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Open world sign paper. Professional whole indicate every street between. In card develop tree foreign treat.",
+        "bio": "Travel side paper American believe mean. Also usually station head specific."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
