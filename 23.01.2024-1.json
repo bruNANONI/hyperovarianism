@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Klein",
+    "age": 80,
+    "address": {
+        "street": "Melissa Isle",
+        "city": "Lake Jaclyn",
+        "state": "Indiana",
+        "zip": "09999"
+    },
+    "contact": {
+        "phone": "762-906-7002x8915",
+        "servicePhone": "800339245"
+    },
+    "birthday": "1945-26-09",
+    "ip": "223.50.69.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Similar whose treat write next level total. Describe second national responsibility.",
+        "bio": "Decide report like buy by baby. Nor end friend by attack attack.\nStuff loss political as six. Story task party east."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
