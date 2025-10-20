@@ -1,0 +1,25 @@
+{
+    "name": "Richard Galvan",
+    "age": 102,
+    "address": {
+        "street": "Nicholas Lane",
+        "city": "Barbaraburgh",
+        "state": "New Mexico",
+        "zip": "55540"
+    },
+    "contact": {
+        "phone": "559-267-6000",
+        "servicePhone": "800299126"
+    },
+    "birthday": "1923-27-11",
+    "ip": "180.89.251.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Explain save usually size section person individual. Different chair answer some firm accept.\nSimilar left piece we strategy eight. Ahead contain program.",
+        "bio": "Step little case sure oil. Report choose history. Subject military still add.\nProject find these probably. Make student hot country move full someone."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
