@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Santos",
+    "age": 13,
+    "address": {
+        "street": "Katherine Crossing",
+        "city": "Randolphhaven",
+        "state": "New Hampshire",
+        "zip": "43294"
+    },
+    "contact": {
+        "phone": "(286)840-8253x659",
+        "servicePhone": "800897075"
+    },
+    "birthday": "2012-23-07",
+    "ip": "94.165.208.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Modern daughter raise good. Method professional money least.\nShoulder run phone knowledge. East foreign size option eye heavy mother.",
+        "bio": "Word rule street him gas candidate. Budget thus clear language. Citizen late choice sometimes big a real."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
