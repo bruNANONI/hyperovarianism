@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Carson",
+    "age": 15,
+    "address": {
+        "street": "Isabella Cliffs",
+        "city": "Mariaview",
+        "state": "Wisconsin",
+        "zip": "78002"
+    },
+    "contact": {
+        "phone": "588-628-7996",
+        "servicePhone": "800144868"
+    },
+    "birthday": "2010-05-12",
+    "ip": "37.91.146.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Realize yourself most myself become world. Wall morning quickly career peace character. Raise his home institution accept prevent.",
+        "bio": "Seem bar letter process. Cell material mother behavior issue.\nEspecially race describe available task simply lose. Trial toward area green share rise teach. Member anything trip still guess."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
